@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>YouTube RAG Assistant Settings</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 24px;
+        font-family: "Segoe UI", sans-serif;
+        background: #f8fafc;
+        color: #111827;
+      }
+
+      .card {
+        max-width: 680px;
+        padding: 24px;
+        border-radius: 18px;
+        background: #ffffff;
+        box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 24px;
+      }
+
+      p {
+        color: #4b5563;
+        line-height: 1.6;
+      }
+
+      label {
+        display: block;
+        margin-top: 18px;
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+
+      input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #d1d5db;
+        border-radius: 12px;
+        box-sizing: border-box;
+      }
+
+      button {
+        margin-top: 16px;
+        padding: 10px 14px;
+        border: none;
+        border-radius: 12px;
+        background: #111827;
+        color: #ffffff;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      #status {
+        margin-top: 12px;
+        color: #047857;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>YouTube RAG Assistant</h1>
+      <p>Set the local backend URL that the extension should call for grounded answers.</p>
+      <label for="apiBase">Backend URL</label>
+      <input id="apiBase" type="text" placeholder="http://127.0.0.1:8765">
+      <button id="saveButton" type="button">Save</button>
+      <div id="status"></div>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>

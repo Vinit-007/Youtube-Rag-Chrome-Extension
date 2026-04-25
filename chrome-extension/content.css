@@ -1,0 +1,163 @@
+#yt-rag-root {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483647;
+  font-family: "Segoe UI", sans-serif;
+}
+
+#yt-rag-launcher {
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #ff3d00, #ff1744);
+  color: #fff;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+#yt-rag-panel {
+  width: 360px;
+  max-height: 72vh;
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.98);
+  color: #111827;
+  border: 1px solid rgba(17, 24, 39, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+  display: none;
+}
+
+#yt-rag-panel.yt-rag-open {
+  display: block;
+}
+
+.yt-rag-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: #fff;
+}
+
+.yt-rag-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.yt-rag-subtitle {
+  margin-top: 4px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.yt-rag-close {
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.yt-rag-body {
+  padding: 16px;
+}
+
+.yt-rag-status {
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.yt-rag-input {
+  width: 100%;
+  min-height: 88px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  resize: vertical;
+  font: inherit;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.yt-rag-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.yt-rag-submit,
+.yt-rag-refresh {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.yt-rag-submit {
+  background: #111827;
+  color: #fff;
+  font-weight: 600;
+}
+
+.yt-rag-refresh {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.yt-rag-answer {
+  margin-top: 16px;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.yt-rag-meta {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.yt-rag-meta strong {
+  color: #111827;
+}
+
+.yt-rag-citations {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.yt-rag-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  #yt-rag-root {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  #yt-rag-panel {
+    width: auto;
+  }
+}
